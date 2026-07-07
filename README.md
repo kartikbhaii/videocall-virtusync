@@ -46,7 +46,7 @@ VirtuSync is a real-time video conferencing and chat application built using Nod
 
 1.  Clone the repository:
     ```bash
-    <!-- git clone https://github.com/kartikbhaii/videocall-virtusync -->
+    git clone https://github.com/kartikbhaii/videocall-virtusync
     cd virtusync
     ```
 2.  Install the dependencies:
